@@ -8,3 +8,6 @@ Component MultiSchedule has additional attributes, which are specific for this v
 * [`resourcesInitiallyExpanded`](https://fullcalendar.io/docs/v5/resourcesInitiallyExpanded)
 * [`slotMinWidth`](https://fullcalendar.io/docs/v5/slotMinWidth)
 * [`eventMinWidth`](https://fullcalendar.io/docs/v5/eventMinWidth)
+
+Example view without any specific settings
+![](https://github.com/bvfalcon/primefaces-multischedule/blob/master/timeline.png)
